@@ -1,0 +1,30 @@
+.aipi-wrap {
+    max-width: 700px;
+}
+
+.aipi-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.aipi-card label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.aipi-card input,
+.aipi-card select {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 5px;
+}
+
+.aipi-help {
+    margin-top: 15px;
+    background: #f6f7f7;
+    padding: 10px;
+    border-left: 4px solid #2271b1;
+}
